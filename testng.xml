@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Nixonex Automation Suite">
+    <test name="Full E-commerce Flow">
+        <classes>
+            <class name="com.nixonex.tests.RegisterTest"/>
+            <class name="com.nixonex.tests.LoginTest"/>
+            <class name="com.nixonex.tests.ProductTest"/>
+            <class name="com.nixonex.tests.CartTest"/>
+            <class name="com.nixonex.tests.CheckoutTest"/>
+        </classes>
+    </test>
+</suite>
